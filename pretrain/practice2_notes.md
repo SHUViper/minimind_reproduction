@@ -61,7 +61,7 @@ Epoch:[1/1](9920/9924), loss: 2.3128, logits_loss: 2.3128, aux_loss: 0.0000, lr:
 Epoch:[1/1](9924/9924), loss: 2.3151, logits_loss: 2.3151, aux_loss: 0.0000, lr: 0.00005000
 ```
 
-![image-20260512161032820](.\images\image-20260512161032820.png)
+![image-20260512161032820](./images/image-20260512161032820.png)
 
 可以看到训练完整跑到了 `9924/9924`，说明 1 个 epoch 已完成。`aux_loss=0` 是因为本次没有启用 MoE；主要训练目标来自 `logits_loss`，也就是 next-token prediction 的交叉熵损失。
 
